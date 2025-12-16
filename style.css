@@ -1,0 +1,302 @@
+/* 🌈 ROOT COLORS */
+:root {
+    --bg: #fffaf6;
+    --surface: #ffffff;
+    --muted: #f8e9ff;
+    --primary: #d783e4;
+    --primary-dark: #b058c4;
+    --text: #443053;
+    --text-light: #6e5a7a;
+    --radius: 14px;
+    --shadow: rgba(0, 0, 0, 0.08);
+}
+
+/* GLOBAL RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: var(--bg);
+    display: flex;
+    color: var(--text);
+}
+
+/* --------------------------
+   LEFT SIDEBAR
+--------------------------- */
+.sidebar {
+    width: 220px;
+    background: var(--surface);
+    padding: 20px;
+    height: 100vh;
+    box-shadow: 2px 0 10px var(--shadow);
+    position: fixed;
+    top: 0;
+    left: 0;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.sidebar nav a {
+    display: block;
+    padding: 12px;
+    margin: 6px 0;
+    border-radius: var(--radius);
+    cursor: pointer;
+    color: var(--text);
+}
+
+.sidebar nav a:hover,
+.sidebar nav a.active {
+    background: var(--primary);
+    color: white;
+}
+
+/* --------------------------
+   TOP BAR
+--------------------------- */
+.topbar {
+    position: fixed;
+    left: 220px;
+    right: 320px;
+    height: 60px;
+    background: var(--surface);
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+    box-shadow: 0 2px 8px var(--shadow);
+}
+
+#menuBtn {
+    display: none;
+    font-size: 22px;
+    background: none;
+    border: none;
+}
+
+/* --------------------------
+   MAIN CONTENT
+--------------------------- */
+.content {
+    margin-left: 220px;
+    margin-right: 320px;
+    padding: 20px;
+    padding-top: 65px;
+    width: 100%;
+}
+
+.section {
+    display: none;
+}
+
+.section.visible {
+    display: block;
+}
+
+/* --------------------------
+   FEED / POSTS
+--------------------------- */
+.feed {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+}
+
+.post {
+    background: var(--surface);
+    padding: 15px;
+    border-radius: var(--radius);
+    box-shadow: 0 4px 12px var(--shadow);
+    text-align: center;
+}
+
+.post img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: var(--radius);
+    margin-bottom: 10px;
+}
+
+.connect-btn {
+    margin-top: 8px;
+    padding: 8px 14px;
+    background: var(--primary);
+    color: white;
+    border: none;
+    border-radius: var(--radius);
+    cursor: pointer;
+}
+
+.connect-btn:hover {
+    background: var(--primary-dark);
+}
+
+/* --------------------------
+   PETS GRID
+--------------------------- */
+.pets-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+    gap: 20px;
+}
+
+.pet-card {
+    background: var(--surface);
+    padding: 15px;
+    text-align: center;
+    border-radius: var(--radius);
+    box-shadow: 0 4px 10px var(--shadow);
+}
+
+/* --------------------------
+   HEALTH GRID
+--------------------------- */
+.health-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 15px;
+}
+
+.health-box {
+    background: var(--surface);
+    padding: 15px;
+    border-radius: var(--radius);
+    box-shadow: 0 4px 10px var(--shadow);
+}
+
+/* --------------------------
+   SETTINGS
+--------------------------- */
+.settings-item {
+    background: var(--surface);
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: var(--radius);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 10px var(--shadow);
+}
+
+/* --------------------------
+   FAQ
+--------------------------- */
+.faq-item {
+    margin-bottom: 10px;
+}
+
+.faq-question {
+    width: 100%;
+    text-align: left;
+    padding: 12px;
+    background: var(--primary);
+    border: none;
+    color: white;
+    border-radius: var(--radius);
+}
+
+.faq-answer {
+    background: var(--surface);
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: var(--radius);
+    display: none;
+}
+
+/* --------------------------
+   RIGHT PROFILE CARD
+--------------------------- */
+.profile-card {
+    position: fixed;
+    right: 0;
+    top: 0;
+    width: 318px;
+    height: 100vh;
+    padding: 20px;
+    background: var(--surface);
+    box-shadow: -2px 0 10px var(--shadow);
+    overflow-y: auto;
+}
+
+.profile-pic {
+    width: 100%;
+    border-radius: var(--radius);
+}
+
+.username {
+    margin-top: 10px;
+}
+
+.stats {
+    display: flex;
+    justify-content: space-between;
+    margin: 15px 0;
+}
+
+.stats div {
+    text-align: center;
+}
+
+.edit-btn {
+    width: 100%;
+    padding: 10px;
+    background: var(--primary);
+    border: none;
+    color: white;
+    border-radius: var(--radius);
+    cursor: pointer;
+}
+
+.edit-btn:hover {
+    background: var(--primary-dark);
+}
+
+.health-tips-card {
+    margin-top: 20px;
+}
+
+.health-title {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+/* --------------------------
+   MOBILE RESPONSIVE
+--------------------------- */
+@media (max-width: 900px) {
+    .sidebar {
+        left: -240px;
+        transition: 0.3s;
+    }
+
+    .sidebar.open {
+        left: 0;
+    }
+
+    #menuBtn {
+        display: block;
+    }
+
+    .topbar {
+        left: 0;
+        right: 0;
+    }
+
+    .content {
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    .profile-card {
+        display: none;
+    }
+}
